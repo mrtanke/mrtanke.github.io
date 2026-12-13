@@ -51,9 +51,14 @@ params:
   homeInfoParams:
     Title: "Tan Ke"
     Content: >
-      I'm a second-year Data and Computer Science Master student at [Heidelberg University](https://www.uni-heidelberg.de/).
-      Since 2025, I have been documenting my studying and research notes on this blog.
-      I am broadly interested in embodied intelligence, with a current focus on vision-language-action (VLA) models and world models.
+      I'm a Data and Computer Science M.Sc. student at [Heidelberg University](https://www.uni-heidelberg.de/)
+      and currently a Research Intern at [CARIAD SE](https://cariad.technology/), working on Vision-Language-Action models for autonomous driving.
+
+      - - 
+
+      My research interests lie in embodied intelligence, particularly Vision-Language-Action (VLA) models and post-training.
+
+      Since 2025, I have been documenting my research notes, projects, and learning on this site.
       
       - -
 
@@ -66,9 +71,15 @@ params:
     - name: github
       title: View Source on Github
       url: "https://github.com/mrtanke"
-    - name: KoFi
-      title: Buy me a Ko-Fi :)
-      url: "https://ko-fi.com/ke_tan"
+    - name: linkedin
+      title: Connect on LinkedIn
+      url: "https://www.linkedin.com/in/ke-tan-8387963b5"
+    - name: email
+      title: Email me
+      url: "mailto:mrtanke2024@gmail.com"
+    # - name: KoFi
+    #   title: Buy me a Ko-Fi :)
+    #   url: "https://ko-fi.com/ke_tan"
 
 
   # label:
